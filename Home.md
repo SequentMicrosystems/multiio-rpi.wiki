@@ -150,6 +150,29 @@ of the RS485 bus:
 ```bash
 multiio 0 wcfgmb 0 0 0 0
 ```
+In order to use the card as a passive RS485 transceiver you need to enable the Raspberry serial port:
+```bash
+sudo raspi-config
+```
+Select Interface options:
+
+![screen 1](https://github.com/user-attachments/assets/57855901-6599-4daa-8c59-3032f702e2bb)
+
+Select Serial port:
+
+![screen 2](https://github.com/user-attachments/assets/24c7f654-2510-4398-b82d-f086868cc2ad)
+
+Disable ssh over serial:
+
+![screen 3](https://github.com/user-attachments/assets/49631b5e-addb-48d5-896a-e422a06eaf47)
+
+Enable the port:
+
+![screen 4](https://github.com/user-attachments/assets/a62e0012-e253-4d87-8245-b93c5c57bc32)
+
+Save
+
+![screen 5](https://github.com/user-attachments/assets/b50e9210-7098-479d-a616-239e172945ad)
 
 If jumpers are removed, the card operates as MODBUS slave and implements the MODBUS RTU
 protocol. Any MODBUS master can access all the card's inputs, and set all the outputs using standard
