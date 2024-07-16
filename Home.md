@@ -156,23 +156,23 @@ sudo raspi-config
 ```
 Select Interface options:
 
-![screen 1](https://github.com/user-attachments/assets/57855901-6599-4daa-8c59-3032f702e2bb)
+![screen 1](https://github.com/user-attachments/assets/69d8a621-e60f-4acd-8482-fd94228520d9)
 
 Select Serial port:
 
-![screen 2](https://github.com/user-attachments/assets/24c7f654-2510-4398-b82d-f086868cc2ad)
+![screen 2](https://github.com/user-attachments/assets/87da07ac-b2d7-4d2d-8f04-8abfed757b67)
 
 Disable ssh over serial:
 
-![screen 3](https://github.com/user-attachments/assets/49631b5e-addb-48d5-896a-e422a06eaf47)
+![screen 3](https://github.com/user-attachments/assets/0a8b19fb-7177-439e-867e-0bbf380bae6b)
 
 Enable the port:
 
-![screen 4](https://github.com/user-attachments/assets/a62e0012-e253-4d87-8245-b93c5c57bc32)
+![screen 4](https://github.com/user-attachments/assets/d6dfe32c-eaf9-46c3-bd9a-f330315f84b4)
 
 Save
 
-![screen 5](https://github.com/user-attachments/assets/b50e9210-7098-479d-a616-239e172945ad)
+![screen 5](https://github.com/user-attachments/assets/fd55b6e2-db58-4911-8cde-8824b713de55)
 
 If jumpers are removed, the card operates as MODBUS slave and implements the MODBUS RTU
 protocol. Any MODBUS master can access all the card's inputs, and set all the outputs using standard
