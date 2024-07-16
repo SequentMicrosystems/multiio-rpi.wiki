@@ -190,7 +190,7 @@ control (jumpers removed) the RS485 signals. See the command line online help fo
 The RS232 communication can be done only with the additional serial port of the Raspberry Pi. The transceiver is connecte to the raspberry GPIO12 and GPIO13 which can be configured as a serial port only for Raspberry 4 and 5 by adding the following lines to the ```/boot/config.txt``` file.
 Open a terminal and edit the file:
 ```bash
-sudo nano boot/config.txt
+sudo nano /boot/config.txt
 ```
 Search for the lines where the serial port is enabled and add the following lines so the section will look like this:
 
