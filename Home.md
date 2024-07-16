@@ -174,6 +174,8 @@ Save
 
 ![screen 5](https://github.com/user-attachments/assets/fd55b6e2-db58-4911-8cde-8824b713de55)
 
+Now you can access it as ```dev/ttyAMA0``` under Python, Node-RED serial node, or any preferred language.
+
 If jumpers are removed, the card operates as MODBUS slave and implements the MODBUS RTU
 protocol. Any MODBUS master can access all the card's inputs, and set all the outputs using standard
 MODBUS commands. A detailed list of commands implemented can be found on GitHub:
@@ -182,6 +184,33 @@ https://github.com/SequentMicrosystems/megabas-rpi/blob/master/Modbus.md
 
 In both configurations the local processor needs to be programmed to release (jumpers installed) or
 control (jumpers removed) the RS485 signals. See the command line online help for further information.
+
+## RS 232 Communication
+
+The RS232 communication can be done only with the additional serial port of the Raspberry Pi. The transceiver is connecte to the raspberry GPIO12 and GPIO13 which can be configured as a serial port only for Raspberry 4 and 5 by adding the following lines to the ```/boot/config.txt``` file.
+Open a terminal and edit the file:
+```bash
+sudo nano boot/config.txt
+```
+Search for the lines where the serial port is enabled and add the following lines so the section will look like this:
+
+```bash
+[all]
+enable_uart=1
+dtoverlay=pi3-miniuart-bt
+dtoverlay=uart5
+dtoverlay=uart4
+dtoverlay=uart3
+dtoverlay=uart2
+```
+Save the file and reboot the Pi.
+
+Place a jumper on the "RXEN" header:
+
+![Enable 232](https://github.com/user-attachments/assets/90cf816a-ce76-4f6a-9240-f9454e8a2fc9)
+
+Use RS232 port on the Raspberry as ```dev/ttyAMA4```
+
 
 ## Stack Level Settings
 
