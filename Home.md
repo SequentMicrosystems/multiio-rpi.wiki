@@ -177,7 +177,7 @@ Save
 Now you can access it as ```dev/ttyAMA0``` under Python, Node-RED serial node, or any preferred language.
 
 If jumpers are removed, the card operates as MODBUS slave and implements the MODBUS RTU
-protocol. Any MODBUS master can access all the card's inputs, and set all the outputs using standard
+protocol. Any MODBUS master can access all the card's inputs and set all the outputs using standard
 MODBUS commands. A detailed list of commands implemented can be found on GitHub:
 
 https://github.com/SequentMicrosystems/megabas-rpi/blob/master/Modbus.md
@@ -187,7 +187,7 @@ control (jumpers removed) the RS485 signals. See the command line online help fo
 
 ## RS-232 Communication
 
-The RS232 communication can be done only with the additional serial port of the Raspberry Pi. The transceiver is connecte to the raspberry GPIO12 and GPIO13 which can be configured as a serial port only for Raspberry 4 and 5 by adding the following lines to the ```/boot/config.txt``` file.
+The RS232 communication can be done only with the additional serial port of the Raspberry Pi. The transceiver is connected to the Raspberry GPIO12 and GPIO13 which can be configured as a serial port only for Raspberry 4 and 5 by adding the following lines to the ```/boot/config.txt``` file.
 Open a terminal and edit the file:
 ```bash
 sudo nano /boot/config.txt
@@ -227,7 +227,7 @@ option.
 
 ## Power Requirements
 
-The Multi-IO Card requires an external 24VDC regulated power supply. Power is supplied to the board
+The Multi-IO Card requires an external 24VDC-regulated power supply. Power is supplied to the board
 through a 2 pin pluggable connector located in the upper right corner of the board. When power is
 applied to the board, the power led is flashing to indicate normal operation. The top pin is the positive.
 An on-board 2.5A fuse protects your power supply and wires from accidental shorts. The fuse is not
@@ -244,7 +244,7 @@ supply to power all the cards. The user must split the cable and run the wires t
 
 ## Digital Inputs Configuration
 
-Optically isolated digital inputs can be configured as 4 inputs with common ground, or 2 isolated inputs.
+Optically isolated digital inputs can be configured as 4 inputs with common ground or 2 isolated inputs.
 Four 3-pin jumpers in the upper left corner of the board are provided to change the digital inputs
 configuration. All four jumpers have to be installed in the same position (all left or all right)
 
@@ -261,8 +261,8 @@ configuration. All four jumpers have to be installed in the same position (all l
 
 ## Rtd Inputs
 
-Two RTD Inputs using 24 bit delta sigma operational amplifiers can be used for precision temperature
-reading with 3-wire PT100 probes. The inputs share a 2-level 3 pin pluggable connector. Wire the PT
+Two RTD Inputs using 24-bit delta sigma operational amplifiers can be used for precision temperature
+reading with 3-wire PT100 probes. The inputs share a 2-level 3-pin pluggable connector. Wire the PT
 probes as shown on the card’s silkscreen:
 
 ![image](https://github.com/SequentMicrosystems/multiio-rpi/assets/63238534/d8b97ef6-acb2-47c4-bea8-e07e4c89927c)
@@ -290,7 +290,7 @@ corner of the board:
 The Multi-IO Card uses only the I2C port to communicate with Raspberry Pi. In addition to the two I2C
 pins, the following GPIO pins can be used if needed:
 
-TXD0/RXD0 (pins 8 and 10) are routed the RS485 transceiver through jumpers. Set the jumpers ON to
+TXD0/RXD0 (pins 8 and 10) are routed to the RS485 transceiver through jumpers. Set the jumpers ON to
 drive the RS485 port from Raspberry Pi.
 
 GPIO12/GPIO13 (pins 32 and 33) are routed to the RS232 transceiver. Pin 33 (RX) is routed through a
@@ -382,7 +382,7 @@ sudo raspi-config
 
 ![image](https://github.com/SequentMicrosystems/megaind-rpi/assets/63238534/e6b73bcf-a14a-4588-b693-0d00064c00dd)
 
-3. Install the megaind software from github.com:
+3. Install the multiio software from github.com:
 ```bash
 cd
 git clone https://github.com/SequentMicrosystems/multiio-rpi.git
