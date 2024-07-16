@@ -203,7 +203,7 @@ dtoverlay=uart4
 dtoverlay=uart3
 dtoverlay=uart2
 ```
-Save the file and reboot the Pi.
+Save the file ```CTRL+O```, exit ```CTRL+X``` and reboot the Pi ``` sudo reboot```.
 
 Place a jumper on the "RXEN" header:
 
