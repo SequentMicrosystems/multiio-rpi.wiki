@@ -148,7 +148,7 @@ by the RS485 protocol. To use this configuration, you need to tell the local pro
 of the RS485 bus:
 
 ```bash
-multiio 0 wcfgmb 0 0 0 0
+multiio 0 cfg485wr 0 0 0 0 0
 ```
 In order to use the card as a passive RS485 transceiver you need to enable the Raspberry serial port:
 ```bash
