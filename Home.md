@@ -185,7 +185,7 @@ https://github.com/SequentMicrosystems/megabas-rpi/blob/master/Modbus.md
 In both configurations the local processor needs to be programmed to release (jumpers installed) or
 control (jumpers removed) the RS485 signals. See the command line online help for further information.
 
-## RS 232 Communication
+## RS-232 Communication
 
 The RS232 communication can be done only with the additional serial port of the Raspberry Pi. The transceiver is connecte to the raspberry GPIO12 and GPIO13 which can be configured as a serial port only for Raspberry 4 and 5 by adding the following lines to the ```/boot/config.txt``` file.
 Open a terminal and edit the file:
@@ -203,7 +203,7 @@ dtoverlay=uart4
 dtoverlay=uart3
 dtoverlay=uart2
 ```
-Save the file ```CTRL+O```, exit ```CTRL+X``` and reboot the Pi ``` sudo reboot```.
+Save the file ```CTRL+O```, exit ```CTRL+X``` and restart the Pi ```sudo reboot```.
 
 Place a jumper on the "RXEN" header:
 
