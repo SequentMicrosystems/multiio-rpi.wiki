@@ -221,6 +221,18 @@ eight cards requires a total of 12 jumpers. Cards can be installed on Raspberry 
 
 ![image](https://github.com/SequentMicrosystems/multiio-rpi/assets/63238534/5a607db6-e02e-4b55-9d04-8ca331613ebc)
 
+| Stack Level | JMP/SW ID 2/1/0 | I2C Address |
+| --- | --- | --- |
+| 0 | OFF/OFF/OFF | 0x06 |
+| 1 | OFF/OFF/ON  | 0x07 |
+| 2 | OFF/ON/OFF | 0x08 |
+| 3 | OFF/ON/ON  | 0x09 |
+| 4 | ON/OFF/OFF | 0x0a |
+| 5 | ON/OFF/ON  | 0x0b |
+| 6 | ON/ON/OFF | 0x0c |
+| 7 | ON/ON/ON  | 0x0d |
+
+
 To find out the stack level of all the cards installed in your system run the command line with the “-list”
 option.
 
@@ -228,7 +240,7 @@ option.
 ## Power Requirements
 
 The Multi-IO Card requires an external 24VDC-regulated power supply. Power is supplied to the board
-through a 2 pin pluggable connector located in the upper right corner of the board. When power is
+through a 2-pin pluggable connector located in the upper right corner of the board. When power is
 applied to the board, the power led is flashing to indicate normal operation. The top pin is the positive.
 An on-board 2.5A fuse protects your power supply and wires from accidental shorts. The fuse is not
 resettable. The board is not protected if reverse polarity power is applied.
