@@ -215,7 +215,7 @@ Use RS232 port on the Raspberry as ```dev/ttyAMA4```
 ## Stack Level Settings
 
 Up to eight Multi-IO Cards can be installed on top of one Raspberry Pi. The card is controlled by
-Raspberry Pi using only the I2C interface. The card occupies the address space 0x20 - 0x27. The local
+Raspberry Pi using only the I2C interface. The card occupies the address space 0x06 - 0x0d. The local
 address can be configured using the three left positions of the J2 jumper block. A maximum stack of
 eight cards requires a total of 12 jumpers. Cards can be installed on Raspberry Pi in any order.
 
