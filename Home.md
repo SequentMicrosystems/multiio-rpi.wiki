@@ -219,8 +219,6 @@ Raspberry Pi using only the I2C interface. The card occupies the address space 0
 address can be configured using the three left positions of the J2 jumper block. A maximum stack of
 eight cards requires a total of 12 jumpers. Cards can be installed on Raspberry Pi in any order.
 
-![image](https://github.com/SequentMicrosystems/multiio-rpi/assets/63238534/5a607db6-e02e-4b55-9d04-8ca331613ebc)
-
 | Stack Level | JMP/SW ID 2/1/0 | I2C Address |
 | --- | --- | --- |
 | 0 | OFF/OFF/OFF | 0x06 |
